@@ -14,12 +14,11 @@
     "enable_mobile_home_screen": false,
     "fflags": {
         "DFFlagTextureQualityOverrideEnabled": true,
+        "DFIntTextureQualityOverride": 3,
         "DFIntCSGLevelOfDetailSwitchingDistance": 1000,
         "DFIntCSGLevelOfDetailSwitchingDistanceL12": 222,
         "DFIntCSGLevelOfDetailSwitchingDistanceL23": 444,
         "DFIntCSGLevelOfDetailSwitchingDistanceL34": 777,
-        "DFIntTextureQualityOverride": 3,
-        "FFlagExample": true,
         "FFlagHandleAltEnterFullscreenManually": false
     },
     "graphics_optimization_mode": "quality",
