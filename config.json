@@ -14,11 +14,20 @@
     "enable_mobile_home_screen": false,
     "fflags": {
         "DFFlagTextureQualityOverrideEnabled": true,
+<<<<<<< HEAD
         "DFIntTextureQualityOverride": 3,
         "DFIntCSGLevelOfDetailSwitchingDistance": 1000,
         "DFIntCSGLevelOfDetailSwitchingDistanceL12": 222,
         "DFIntCSGLevelOfDetailSwitchingDistanceL23": 444,
         "DFIntCSGLevelOfDetailSwitchingDistanceL34": 777,
+=======
+        "DFIntCSGLevelOfDetailSwitchingDistance": 222,
+        "DFIntCSGLevelOfDetailSwitchingDistanceL12": 166,
+        "DFIntCSGLevelOfDetailSwitchingDistanceL23": 111,
+        "DFIntCSGLevelOfDetailSwitchingDistanceL34": 55,
+        "DFIntTextureQualityOverride": 3,
+        "FFlagExample": true,
+>>>>>>> parent of 9114b1a (increased render distance)
         "FFlagHandleAltEnterFullscreenManually": false
     },
     "graphics_optimization_mode": "quality",
