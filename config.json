@@ -7,7 +7,7 @@
 {
     "allow_gamepad_permission": true,
     "close_on_leave": false,
-    "discord_rpc_enabled": false,
+    "discord_rpc_enabled": false, // false cuz i use froststrap
     "discord_rpc_show_join_button": false,
     "enable_gamemode": true,
     "enable_hidpi": true,
