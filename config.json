@@ -20,7 +20,7 @@
         "DFIntCSGLevelOfDetailSwitchingDistanceL34": 777,
         "DFIntTextureQualityOverride": 3,
         "FFlagExample": true,
-        "FFlagHandleAltEnterFullscreenManually": true
+        "FFlagHandleAltEnterFullscreenManually": false
     },
     "graphics_optimization_mode": "quality",
     "server_location_indicator_enabled": false,
