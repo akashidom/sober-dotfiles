@@ -1,0 +1,1 @@
+cp -v $PWD/config.json $HOME/.var/app/org.vinegarhq.Sober/config/sober/config.json
